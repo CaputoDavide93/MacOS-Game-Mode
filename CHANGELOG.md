@@ -4,6 +4,8 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-18
+
 ### Added
 - **Evidence protocol**: `scripts/measure_lag.py` runs alternating quiet and AirDrop-active ping runs (router and a public host you name), writes CSVs and a report that states null results plainly; [docs/evidence.md](docs/evidence.md) explains the protocol and its limits. Tested on invented fixture data only; no real-Mac result yet.
 - Docs: [safety](docs/safety.md), [uninstall](docs/uninstall.md), [notarisation checklist](docs/notarisation.md) and a draft Homebrew cask in `packaging/homebrew/` (unpublished).
@@ -126,7 +128,8 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 - `--check` (JSON results) and `--screenshots <dir>` command-line modes.
 - App icon drawn as SVG (`App/Design/AppIcon.svg`), rendered by `tools/gen_icon.sh`.
 
-[Unreleased]: https://github.com/CaputoDavide93/MacOS-Game-Mode/compare/v0.4.0...HEAD
+[Unreleased]: https://github.com/CaputoDavide93/MacOS-Game-Mode/compare/v0.5.0...HEAD
+[0.5.0]: https://github.com/CaputoDavide93/MacOS-Game-Mode/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/CaputoDavide93/MacOS-Game-Mode/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/CaputoDavide93/MacOS-Game-Mode/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/CaputoDavide93/MacOS-Game-Mode/compare/v0.1.1...v0.2.0
