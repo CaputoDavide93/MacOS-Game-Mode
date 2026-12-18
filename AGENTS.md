@@ -51,5 +51,5 @@ the same gate (`.github/workflows/ci.yml`); `release.yml` builds releases.
   are never edited by hand. User-visible changes get a `CHANGELOG.md` entry.
 - Never commit secrets, signing identities, keys, tokens, IP addresses, private
   hostnames or personal e-mail. `.env.example` documents the optional `SIGN_ID`
-  for `scripts/build.sh`. The one public contact address is 17005686+CaputoDavide93@users.noreply.github.com.
+  for `scripts/build.sh`. No e-mail address is published in this repository: report vulnerabilities through GitHub private vulnerability reporting (Security tab, "Report a vulnerability") and everything else through Issues.
 - No purchases, ads or analytics.
