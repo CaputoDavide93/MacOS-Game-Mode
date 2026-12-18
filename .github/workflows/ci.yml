@@ -4,21 +4,15 @@ on:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   test:
     runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v7
-      - name: Core tests
-        working-directory: Packages/GameReadyCore
-        run: swift test
-      - name: Measurement tool tests
-        run: python3 -m unittest discover -s tests
-      - name: Strings and diagram are current
-        run: |
-          python3 tools/gen_strings.py --check
-          python3 tools/gen_diagram.py --check
-      - name: Build the app
-        run: |
-          brew install xcodegen
-          scripts/build.sh
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Install the tools the gate needs
+        run: brew install xcodegen shellcheck
+      - name: The gate (core tests, measurement tool, strings, diagram, shell lint, build)
+        run: scripts/check.sh

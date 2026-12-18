@@ -29,7 +29,7 @@ the same gate (`.github/workflows/ci.yml`); `release.yml` builds releases.
 - `project.yml`: XcodeGen definition; the `.xcodeproj` is generated.
 - `tools/`: `strings/<lang>.json` + `gen_strings.py`, `gen_diagram.py`,
   `gen-icon.sh`, `strip_png.py`, `brand/brand_kit.py`.
-- `scripts/`: `build.sh`, `check.sh`. `docs/`: start at `docs/README.md`.
+- `scripts/`: `build.sh`, `check.sh`, `lint-shell.sh`. `docs/`: start at `docs/README.md`.
 
 ## Do not change
 

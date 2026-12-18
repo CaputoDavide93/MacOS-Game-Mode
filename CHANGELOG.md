@@ -28,6 +28,8 @@ All notable changes to this project are documented here. Format: [Keep a Changel
   browser and its exact steps (Safari's include showing the developer features first; Chrome's
   note the switch is per profile), checks again by itself when you come back from the browser,
   and offers to switch when a different supported browser is the one open.
+- The shell lint (`scripts/lint-shell.sh`, run by `scripts/check.sh`) fails on shellcheck warnings instead of ignoring them, and a failed build now fails `scripts/check.sh` (it used to print nothing and still say PASS); it skips shellcheck, with a visible message, only when it is not installed (and never in CI).
+- CI runs `scripts/check.sh` with shellcheck installed, so the README's "same as scripts/check.sh" is true; workflow tokens are read-only by default, `release.yml` grants `contents: write` only to its one job, and the actions are pinned by commit SHA.
 
 ## [0.4.0] - 2026-10-14
 

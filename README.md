@@ -256,7 +256,7 @@ MacOS-Game-Mode/
 │   └── Info.plist, GameReady.entitlements
 ├── Packages/GameReadyCore/ # 🧠 rules + tests, no I/O
 ├── docs/                   # 📚 setup, how it works, FAQ, troubleshooting, evidence, safety, uninstall, notarisation, decisions, privacy, testing, assets
-├── scripts/                # 🛠️ build.sh, check.sh, measure_lag.py
+├── scripts/                # 🛠️ build.sh, check.sh, lint-shell.sh, measure_lag.py
 ├── tests/                  # 🧪 test_measure_lag.py and its fixtures
 ├── packaging/homebrew/     # 📦 game-ready.rb, a draft cask (not published)
 ├── tools/                  # 🔧 strings/<lang>.json + gen_strings.py, gen_diagram.py, gen-icon.sh, strip_png.py, brand/brand_kit.py
